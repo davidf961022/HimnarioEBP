@@ -1,0 +1,38 @@
+# Codemagic: compila la app para iPhone en una Mac de la nube y deja un .ipa SIN FIRMAR.
+# Después se firma e instala desde Windows con Sideloadly usando un Apple ID gratuito.
+#
+# Uso: codemagic.io → entrar con GitHub → agregar el repositorio HimnarioEBP →
+#      elegir el workflow "iOS (ipa sin firmar)" → Start new build.
+workflows:
+  ios-sin-firmar:
+    name: iOS (ipa sin firmar)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    environment:
+      flutter: 3.50.2
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Dependencias
+        script: |
+          cd app
+          flutter pub get
+      - name: Pruebas
+        script: |
+          cd app
+          flutter test
+      - name: Compilar (sin firma)
+        script: |
+          cd app
+          flutter build ios --release --no-codesign
+      - name: Empaquetar .ipa
+        script: |
+          cd app
+          rm -rf Payload
+          mkdir Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          echo "Audios en el bundle: $(ls Payload/Runner.app/audio | wc -l)"
+          zip -qry HimnarioEBP-sin-firmar.ipa Payload
+          ls -lh HimnarioEBP-sin-firmar.ipa
+    artifacts:
+      - app/HimnarioEBP-sin-firmar.ipa
