@@ -1,0 +1,661 @@
+a1|He aquí que tu eres hermoso
+a2|Adorar desde los cielos
+a3|En el tercer cielo
+a4|¡Aleluya! ¡Aleluya!
+a5|Un dia vere a mi Señor
+a6|Traigo al altar mi presente
+a7|Aleluya al Cordero
+a8|¡Cantad! ¡Cantad!
+a9|Cantad de los cantares
+a10|Al hacer Jesús su entrada triunfal
+a11|Anhelo en las regias mansiones
+a12|Hoy es tiempo de alabar al Señor
+a13|Los angeles alaban al Señor
+a14|Loores dad a Emmanuel
+a15|Todos canten al Señor
+a16|Gozo que esta iglesia tiene hoy
+a17|¡Gloria! ¡Gloria!
+a18|Loores dad a Cristo
+a19|¡Hosanna! Rey de la gloria
+a20|Bendito sea el Rey de reyes
+a21|Camino de cardos
+a22|La iglesia tiene un Rey
+a23|Jovenes: trabajemos
+a24|Si fuerzas te faltan para caminar
+a25|El dia final
+a26|Siento gozo dentro de mi
+a27|¡Gloria a Dios!
+a28|¡Amor! ¡Amor!
+a29|¡Hosanna! Rey de gloria
+a30|¿Quien nos apartara?
+a31|Contendamos, jovenes
+a32|El mensajero de Cristo
+a33|Todos los redimidos
+a34|¡Ho cuan bueno y cuan hermoso!
+a35|¿Quien es esta?
+a36|Venid fieles de Dios
+a37|Bendito sea Jehová
+a38|¡Senor! ¡Señor!
+a39|Igue tu carrera
+a40|El antiguo pacto
+a41|Hay gozo en el cielo
+a42|Alegria y gran bendicion
+a43|Quiero amarte Señor
+a44|Mi conversion
+a45|A combatir
+a46|En esta reunion, Señor Jesús
+a47|Gozo y paz
+a48|Gocemonos y alegremonos
+a49|Vencere, vencere
+a50|Lampara en mi senda es
+a51|El rollo santo
+a52|Que dulce es tu enseñanza
+a53|Hay un libro que fue escrito
+a54|Las sagradas escrituras
+a55|Yo siempre sigo a Jesucristo
+a56|Fue el Cordero y tomo el libro
+a57|En la Biblia encontramos la enseñanza
+a58|El grande amor de un Salvador
+a59|Me ama Jesús
+a60|Fui una dracma perdida
+a61|Ando con Cristo
+a62|Salvacion prometio el Señor
+a63|Con gratitud ¡ho santo Dios!
+a64|Bendicion recibio tu iglesia
+a65|Con tu amor y tu sangre preciosa
+a66|Dios de amor
+a67|En otro tiempo yo me encontre
+a68|No temas que yo redimi
+a69|Has hallado la paz
+a70|Hermano, dinos hoy
+a71|La diestra de Jehová hace proezas
+a72|El Rey de gloria
+a73|Gozaremos hoy
+a74|Para ti mi Señor
+a75|Del oriente y occidente
+a76|La tumba lo encerro
+a77|Un denario
+a78|El Señor Jesús viene
+a79|Ya se acerca el dia
+a80|Dame un nuevo corazon
+a81|Firmes y adelante
+a82|La esposa se viste de gala
+a83|Viene Cristo el Salvador
+a84|Este mundo infiel
+a85|La esposa del Cordero
+a86|Partio mi Maestro
+a87|Con que pagaremos
+a88|Yo tengo un Pastor
+a89|Estad alerta
+a90|A preparar moradas
+a91|Con voz benigna
+a92|Tu la escogida de entre los pueblos
+a93|Lo los cielos un angel vendra
+a94|Pronto aparecera
+a95|Ya despunta el dia
+a96|Cuan tiernamente
+a97|Cuando venga mi Señor
+a98|Yo ire con mi Rey
+a99|Ala en la mansion
+a100|Consolaos, consolaos
+a101|Mis ojos miran a Dios
+a102|La vida que yo tengo
+a103|Una "esperanza reina ya
+a104|Porque el vive
+a105|Hermanos con placer nos vemos
+a106|Alla quiero estar
+a107|Regocijaos los que en el Señor estáis
+a108|A Canaán vamos marchando
+a109|Voy caminando ya
+a110|Tenemos un Señor
+a111|Cuan grande es el
+a112|Un día no muy tarde
+a113|S1on, ciudad celestial
+a114|Yo se que el Padre sabe si
+a115|Venid a mi, mi Señor Jesús
+a116|Mi cantar
+a117|Al terminar esta vida
+a118|Bendito sea Jehová
+a119|Antes que tu seas bautizado
+a120|Traigo mi vida a ti Señor
+a121|S0y feliz
+a122|Peregrinando en el_ desierto'
+a123|Hacla la roca más, alta
+a124|Brillare por Jesús
+a125|Ya resuena alegre la canción
+a126|Cuando mi Dios hizo salvo
+a127|Esta vida esperamos la victoria
+a128|Lucha fiel por la obra de Cristo
+a129|No desmayes, ten valor
+a130|Sigo a Cristo
+a131|A la lucha hermanos míos
+a132|Yo se que Jesús me vino a salvar
+a133|Como el arca de noé
+a134|Sere feliz si caridad hay en mi alma
+a135|Cristo es nuestro jefe
+a136|Los ángeles
+a137|Oh pueblo amado
+a138|Esfuérzate y se valiente
+a139|Con Cristo quiero yo estar
+a140|Por Jesús, luchando
+a141|En estos tiempos en que vivimos
+a142|Un miserable fuera yo
+a143|El que venciere sera vestido
+a144|Adelante escuadrones de Israel
+a145|Por Cristo es dado gozo
+a146|Todos los de Dios nuestro Rey
+a147|Los cielos cuentan la gloria de Dios
+a148|Yo amo a Cristo
+a149|No a nosotros ¡oh Jehová!
+a150|Cuando el Señor saco al pueblo de Israel
+a151|Exploradores cristianos
+a152|Jesús mi fuerte y poderoso
+a153|La esfera azul
+a154|Jehová libertador
+a155|Cuando Cristo me encontró
+a156|Fuiste clavado en la cruz
+a157|Cuando Moisés saco a Israel
+a158|Cuando Cristo
+a159|En la tierra cantare ¡salvo soy!
+a160|El pueblo de Jehová
+a161|La mañana vino ya
+a162|A la virgen fue anunciado
+a163|Que grande gozo siente v a este pueblo
+a164|La samaritana
+a165|¿Que dirás al saber?
+a166|Siembra que hicimos
+a167|Con tiempo te he pedido
+a168|Es el tiempo de la siega
+a169|0H mensajero del Maestro
+a170|Nítido rayo por Cristo
+a171|Habladme mas de Cristo
+a172|Sembrare la simiente preciosa
+a173|Jovenes,- vamos a luchar
+a174|Sal a sembrar, sembrador
+a175|Mensajeros del Rey soberano
+a176|Los mensajeros andan por el mundo
+a177|Señor te llevo en mi corazón
+a178|Tenme brillando. Señor
+a179|¡Salid valiente, oh batallón de Israel
+a180|Los valientes soldados de Cristo
+a181|Los fieles defensores de la fe
+a182|A la lucha soldados de Cristo
+a183|Cristo busca corazones
+a184|Los militantes de Jesús
+a185|¡Oh juventud cristiana! ¡Ve adelante!
+a186|La señal que fue desde el principio
+a187|S0mos escuadrón cristiano
+a188|Los fieles soldados de Dios
+a189|Vallentes soldados en la lucha
+a190|Surgan regias vanguardias
+a191|Luchemos como fieles siervos de Dios
+a192|Cristo me invita que vaya, con el
+a193|Un día
+a194|El Rey ya viene
+a195|Reconciliarte con Dios, necesitas
+a196|No tengas temor
+a197|En las tinieblas la luz resplandeció
+a198|Marcha con gozo ¡oh pueblo del Señor!
+a199|Jesús el Rey... El santo de Israel
+a200|En una en una dura cruz dura cruz
+a201|Sus llego a samaria
+a202|Te desvías por el mar
+a203|Dos vías hay delante
+a204|Este rebaño del buen Pastor
+a205|Vino el Salvador a sufrir
+a206|Seamos sobrios siempre
+a207|Ven a Cristo Jesús
+a208|Amor incomparable
+a209|Oh, mi corazon rebosa
+a210|Grande es Jehová
+a211|Adelante, pueblo del Señor Jesús
+a212|La puerta es Cristo para entrar
+a213|Hoy Jesucristo esta llamando
+a214|Que grande gozo senti
+a215|Encontrandome perdido
+a216|Ya Dios borro mi maldad
+a217|Para mí el vivir es Cristo
+a218|Cantad a Jehová cancion nueva
+a219|Cristo es un manantial de amor
+a220|Hay vida en Jesús
+a221|En pecado me encontro Jesús
+a222|Yo soy bautizado en el nombre de Jesús
+a223|Soy bautizado como manda el Salvador
+a224|Cristo es la fuente de agua de vida
+a225|Vivi en el mundo sin Dios
+a226|Como oveja conduces tu pueblo
+a227|¡Perdon, mi Señor!
+a228|Los que han encontrado la vida
+a229|En las tinieblas mi alma se encontraba
+a230|Dulces melodias cantare
+a231|Tu conoces Señor
+a232|Oi la voz del Espíritu de Dios
+a233|Con Cristo esta mi vida
+a234|Señor, tu ves mi corazon
+a235|A Cristo quiero servirle
+a236|Bienaventurado sera el varon
+a237|Tenemos grande gozo
+a238|Aviva nuestro fragil ser
+a239|¡Oh Cristo amado ¡
+a240|Glorioso dia, cuando escuche tu voz
+a241|Somos salvos por la fe
+a242|Cuando llegue a la meta
+a243|Si habéis pues resucitado
+a244|Que grandes las maravillas de mi Dios
+a245|Mi Jesucristo
+a246|Si alguno tiene sed, venga
+a247|A Cristo yo sigo
+a248|Mi alma vagaba sin Dios
+a249|Un siervo de Dios me contó
+a250|Senda de hinojos yo pude encontrar
+a251|Nuevos horizontes brillan
+a252|María magdalena se rinde a Jesús
+a253|¡Oh que felicidad ya siente mi alma!
+a254|Es para siempre tu bondad
+a255|Nuestra corona
+a256|Oración que sustenta mi alma
+a257|Soy soldado
+a258|Jesús la vida me dio
+a259|Jesús mi Redentor
+a260|Señor, oye mi oración
+a261|Dulces momentos de oración
+a262|Yo era perdido
+a263|Cristo me dice: "límpiate mas"
+a264|Benditos sean los santos de Dios
+a265|¡Oh!, Cuan hermosos es habitar aqui
+a266|Hemos venido a buscar
+a267|Somos un cuerpo en Cristo
+a268|Unid los cantos, todos los santos
+a269|Mi copa aquí rebosa
+a270|La bendición del Señor
+a271|Bendicion, comunion es el cantico divino
+a272|Bendito Jesucristo, por su amor
+a273|Demosle gracias al Señor
+a274|Ya el buen Jesús al cielo ascendio
+a275|El nombre de Dios, es nombre sin igual
+a276|En el servicio del Señor
+a277|Soy feliz en el servicio del Señor
+a278|Cristo es nuestra vid
+a279|Cuan dulce es el nombre de Jesús
+a280|Mi gloria es alabarte
+a281|No temas hermano si sufres
+a282|Quiero sentir bendicion oh dulce Dios
+a283|Este es el gozo del cristiano
+a284|Al rayar el alba
+a285|Yo se que Cristo es mi Pastor
+a286|Sigamos las huellas de Cristo Jesús
+a287|Vamos caminando hacia aquella tierra
+a288|Al compas de mil voces
+a289|Cual nocturno y dulce son
+a290|Caminando, caminando
+a291|Resucito, la nueva dad
+a292|Al huerto van a visitar
+a293|Siento en mi alma grande placer
+a294|Vino un mensajero como precursor de el
+a295|De desear es el monte de Sión
+a296|Siento el fuego
+a297|Jesu hallandome perdido
+a298|Jesucristo ha de llevar
+a299|Anduve yo desamparado
+a300|Te bendecimos
+a301|Ya viene, ya viene
+a302|Te seguiré, Maestro
+a303|Al fragor de la batalla
+a304|Mi alma sacrifica su dulce canción
+a305|Búscame Señor
+a306|La historia nos dice que
+a307|Cuan glorioso
+a308|Sin cesar siempre pienso
+a309|Oh, soldados de Jesús
+a310|A Cristo vivo y sirvo
+a311|Padre, a tus pies me postro
+a312|Siervos y siervas de Dios
+a313|Dios bendiga esta ofrenda
+a314|Sirviendo al Salvador
+a315A|Una noche soñaba
+a315B|Cuando los siervos
+a316|Solo Jesucristo es Dios
+a317|Como rosa fragante
+a318|Este mandamiento Cristo nos lo dio
+a319|Oid toda la tierra quien es Jehová
+a320|Todo fiel cristiano que
+a321|Aleluya que el Señor
+a322|Jesús tiene compasión
+a323|Respetad el nombre de Jehová
+a324|Tu camino puede ser
+a325|El ánimo que Dios me ha dado
+a326|Es Cristo la roca de salvación
+a327|A Cristo yo sigo
+a328|Vinieron del oriente
+a329|El nuevo sol que brillara en Sión
+a330|Alma querida
+a331|En el mundo solo vivo para Cristo
+a332|A Jesucristo ven sin tardar
+a333|La vida que tengo, la debo a Jesús
+a334|¡Oh, que amigo nos es Cristo!
+a335|Dios bendiga las almas unidas
+a336|No te quedes, hermano querido
+a337|Unidos todos, venceremos
+a338|Este es el día
+a339|Cristo ha resucitado
+a340|Incansables compañeros
+a341|Buscando comunión
+a342|Templo de nuestro Dios
+a343|Amo el nombre de Dios
+a344|Tengo un Pastor
+a345|Jehová es mi Dios
+a346|Somos un rebaño en Cristo
+a347|La iglesia se goza
+a348|Para que pecar si soy salvo
+a349|Allí brillo tu luz
+a350|Esto tengo contra ti
+a351|¡Que dulce reposo!
+a352|Que dulce es tu nombre
+a353|¿Venceremos? Si, venceremos
+a354|Llamamiento
+a355|Las tentaciones se presentan
+a356|Enemigo es el pecado
+a357|A veces sopla el viento
+a358|Aunque en esta vida no tenga riquezas
+a359|Jerusalén
+a360|Orad fieles hermanos
+a361|El mundo para mi
+a362|El tiempo esta cerca
+a363|Si tu has pecado
+a364|¿Sabes quieres por que canto tan gozoso?
+a365|Si se humillare mi pueblo
+a366|La paz de Cristo el Señor
+a367|Cristo el Salvador de Israel
+a368|Orar y mas orar
+a369|Resucito el Maestro
+a370|Cuan bella es la historia
+a371|¡Oh Jehová! Escucha mis palabras
+a372|Llegaronse los tiempos
+a373|Cantare, cantare a Jesús
+a374|Ciñe la espada en tu muslo
+a375|Hoy te alabamos, Señor del cielo
+a376|Dicha
+a377|Siervos de Jesús, hombres de verdad
+a378|A primeras horas de dulce mañana
+a379|Vida de paz encontré con mi Rey
+a380|Hay un tesoro incomparable
+a381|Hoy queremos sentir la presencia de Dios
+a382|De tierras muy lejanas venimos con gozo
+a383|Templo de Dios sois vosotros
+a384|Necesidad tenemos de Cristo
+a385|Ya vino la mañana
+a386|Amada del Señor
+a387|Esfuérzate valiente a la batalla
+a388|Canto feliz
+a389|Voy caminando, voy a la gloria
+a390|Jesús vendrá en su gloria
+a391|Cayendo y levantando
+a392|La amada del Maestro se
+a393|Estar cerca de Cristo
+a394|Cristo ya resucito
+a395|Sea bendito Jesucristo
+a396|Todos alegres ensalcemos
+a397|Al saber que hay un Dios
+a398|Jehová tu eres mi buen Pastor
+a399|Cuando a solas vague
+a400|Puedo decir que por Jesús
+a401|Bendito el Dios de Abraham
+a402|Grande gozo siente mi corazón
+a403|Ciegos, venid ante Jesús
+a404|¡Oh, que hermosa historia!
+a405|Llena mi corazón de tu presencia
+a406|Cristo guarda siempre
+a407|Sigo a mi Redentor
+a408|El buen Pastor esta llamando
+a409|Mi medico es el Señor Jesús
+a410|En tus altares !Oh Jehová de los ejércitos!
+a411|Como el perfume
+a412|Un siervo tuyo soy Señor
+a413|Con nuestras voces
+a414|Hay un buen reinado
+a415|Cuan pendón hermoso
+a416|El Espíritu santo
+a417|Ahora voy a cantar
+a418|Si estas cansado
+a419|Allá en el reinado
+a420|El leon de judá es digno
+a421|Venid a mi los tristes
+a422|¿Fallara en la defensa de Sión la juventud?
+a423|Con salterio
+a424|Alcemos nuestra voz al Dios omnipotente
+a425|Cuando Cristo me llama
+a426|A Cristo mi fiel Pastor
+a427|Como el oro y la plata
+a428|Venid, celebremos
+a429|Cantad alegres a Dios
+a430|¡Dios esta aquí!
+a431|Quiero que me ayudes
+a432|Jehová es mi Pastor
+a433|Ayúdame Señor
+a434|Como la palma
+a435|No desmayemos hermanos
+a436|Del mundo malo
+a437|Tengo gozo con el Creador
+a438|Cantan todos los redimidos
+a439|Yo te toque Señor
+a440|Las borrascas del aire llevaron
+a441|Gloria sin fin
+a442|Más allá de las estrellas
+a443|Si pones tus ojos en Cristo
+a444|En una tarde sombría
+a445|Llevando la cruz de Jesús
+a446|El amor de Dios
+a447|Sean benditos hoy
+a448|¡Felicidad! ¡Felicidad!
+a449|Ven Señor, Cristo ven
+a450|Somos la iglesia de Cristo
+a451|Salud
+a452|Estoy contento aquí
+a453|Es el tiempo ya de meditar
+a454|La gran señal
+a455|En un aposento
+a456|Oh que rico es el cristiano
+a457|Cuando veo las nubes
+a458|Por un testimonio
+a459|Los malos tiempos
+a460|Mundo malo
+a461|Tengo un amigo
+a462|Suenen las trompetas
+a463|No me dejes Señor te lo ruego
+a464|Un mensaje a tiempo
+a465|Dadle gracias al Señor
+a466|Con gratitud
+a467|Mensajeros
+a468|Como cuando desciende
+a469|En belem se oyó la voz
+a470|Cuando mis pasos llegan
+a471|Cristianos todos marchemos
+a472|En mi ser tengo paz
+a473|Me siento tan feliz
+a474|Muy crueles los abrojos del camino
+a475|Me hirió el pecado
+a476|Nada Me Aflige
+a477|Al Señor yo le quiero servir
+a478|Oigan esta dulce historia
+a479|Quiero ver a Jesucristo
+a480|Que gloria es decir
+a481|En los negocios del Rey
+a482|Soy peregrino
+a483|Venga fuego celestial
+a484|Le dio Jesús a mi vida
+a485|Yo Espero La Victoria
+a486|Jesucristo nos invita
+a487|Yo tengo gozo, gozo
+a488|Yo quisiera hablarte
+a489|Ya no hay temor
+a490|Mi justicia en los cielos
+a491|Mi alma cual barco
+a492|Mi amado viene
+a493|Gloria a ti Jesús divino
+a494|Cuando la trompeta suene
+a495|Los elegidos del Señor
+a496|Asido de la mano
+a497|Hay una buena simiente
+a498|Jesús es mi Rey soberano
+a499|Cristo nos alumbra
+a500|Dios os guarde
+a501|El médico divino
+a502|Al Rey de los reyes
+a503|Cristo me ha librado
+a504|Predicar el evangelio
+a505|Tan dulce el nombre de Jesús
+a506|Oh, patria del alma
+a507|Si triste estás del alma
+a508|Libro santo por Dios inspirado
+a509|Alcé mi vista al cielo
+a510|Oh cantadmelas otra vez
+a511|Clamaron los justos
+a512|Vamos a la casa de Jehová
+a513|Del santo amor de Cristo
+a514|No tengo nada
+a515|Entrad por la puerta estrecha
+a516|El cielo es tu solio santo
+a517|¿A dónde está la obra de satán?
+a518|Mi petición a Dios
+a519|Levántate hija de Sión
+a520|Loor a ti midio en esta noche
+a521|Mi Redentor
+a522|Al calvario solo Jesús ascendio
+a523|Sed valientes vosotros los cristianos
+a524|Dulces momentos consoladores
+a525|Aunque angustiado me vea
+a526|Orando al Padre está Jesús
+a527|Si alguien tiene entendimiento
+a528|La esperanza de todo cristiano
+a529|Ni oro ni plata
+a530|Mi Jesús ascendio
+a531|Maestro de galilea
+a532|Hay quien interceda
+a533|Una esposa ataviada contemplo
+a534|Yo espero el dia alegre
+a535|Bajo del olivar
+a536|No te de temos hablar de Cristo
+a537|Marchemos presurosos
+a538|Viene otra vez nuestro Salvador
+a539|El consejo de Dios
+a540|El gran día viene
+a541|Cuando llegue al palacio
+a542|Oh que dura es esta palabra
+a543|Día de justicia
+a544|Divino compañero
+a545|Quiero andar mi Señor
+a546|Duerme junto al templo
+a547|Cantan los angeles
+a548|Amada iglesia
+a549|Lluvias de gracia
+a550|Cuántas bondades yo le debo
+a551|Es Jesucristo nuestro guía
+a552|Al rayar el alba
+a553|El hombre que con Cristo edifica
+a554|Mil preguntas
+a555|Yo fui hallado
+a556|Oh Dios visítanos, no tardes
+a557|Porque me guardas
+a558|Soy peregrino aquí
+a559|Si al curel enemigo
+a560|Pecador ven al dulce Jesús
+a561|Oye pecador la voz
+a562|En Jesucristo confia
+a563|Vida eterna él prometió
+a564|Si del pecador anhelas
+a565|Mi pueblo, oye tu mi voz
+a566|Junto a la cruz
+a567|Piedad, oh santo Dios
+a568|Cuando volví al hogar
+a569|Quieres ser salvo
+a570|Yo vagaba mucho tiempo
+a571|¿Quieres sobre el mundo?
+a572|Hay un precioso manantial
+a573|¿Has hallado en Cristo?
+a574|Todo a Cristo yo me rindo
+a575|Que mi vida entera esté
+a576|Vivirás por Cristo
+a577|Tuyo soy Jesús
+a578|Puedo oír tu voz
+a579|Cual mi Cristo
+a580|Ya no es mi vida cual antes fue
+a581|Quiero seguir las pisadas
+a582|Cristo promete
+a583|¡Oh Cristo mío!
+a584|Si alguno está ya en Cristo
+a585|Santo Espíritu dirige
+a586|Haz lo que quieras
+a587|¡Oh cuán dulce!
+a588|Has tratado de llevar tu carga
+a589|En las olas inmensas
+a590|Cuando te quiero
+a591|¿Cómo podré estar triste?
+a592|No tengo cuidados
+a593|Maestro se encrespan las aguas
+a594|Mi Padre es el Rey
+a595|Feliz momento
+a596|Ya viene a mi alma un son
+a597|En obscuridad sin Jesús
+a598|Si tu copa rebosa
+a599|Grande gozo hay en mi alma hoy
+a600|Tierra de la palestina
+a601|Gozandome yo voy
+a602|En presencia estar de Cristo
+a603|Soy peregrino
+a604|No habra tristeza
+a605|Tu palabra santa
+a606|No hay cual Jesús
+a607|Alguna vez ya no estare
+a608|Señales de la venida de Cristo
+a609|¡ Estad por Cristo firmes !
+a610|Despertad
+a611|Los ñiños son de Cristo
+a612|Santo, santo, santo
+a613|Oye Jehová
+a614|Halle un buen amigo
+a615|Una mañana mi vida alumbro
+a616|Ahora Señor
+a617|Todo el Señor hizo por mi
+a618|Te loamos oh Dios
+a619|Cuan gloriosa sera la mañana
+a620|Por fe voy alcanzar la vida eterna
+a621|Llevar la cruz de Cristo
+a622|Jesús es mi refugio
+a623|Yo solo espero ese dia
+a624|Me siento muy contento
+a625|A solas al huerto yo voy
+a626|Hablame Señor
+a627|Amigo ¿cuál es tu destino?
+a628|Padre nuestro
+a629|Solo el poder de Dios
+a630|Dios, Dios mio eres tu
+a631|El clamor de mi pueblo
+a632|Cristo esta buscando
+a633|Si fui motivo de dolor, oh Cristo
+a634|Por mi sufrio en una cruz
+a635|Cristo es la roca
+a636|Oh divino Redentor
+e1|Estribillo 1
+e2|Estribillo 2
+e3|Estribillo 3
+e4|Estribillo 4
+e5|Estribillo 5
+e6|Estribillo 6
+e7|Estribillo 7
+e8|Estribillo 8
+e9|Estribillo 9
+e10|Estribillo 10
+e11|Estribillo 11
+e12|Estribillo 12
+e14|Estribillo 14
+e16|Estribillo 16
+e17|Estribillo 17
+e18|Estribillo 18
+e19|Estribillo 19
+e20|Estribillo 20
+e21|Estribillo 21
+e21a|Estribillo 21 (a)
+e22|Estribillo 22
+e24|Estribillo 24
+e25|Estribillo 25
+e26|Estribillo 26

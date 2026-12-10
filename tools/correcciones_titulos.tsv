@@ -1,0 +1,169 @@
+# Correcciones de títulos (acentos, signos y errores de captura del PDF o de los nombres de audio).
+# build_data.py las aplica al generar himnario.json. Formato: id<TAB>título correcto
+a5	Un día veré a mi Señor
+a13	Los ángeles alaban al Señor
+a23	Jóvenes: trabajemos
+a25	El día final
+a26	Siento gozo dentro de mí
+a30	¿Quién nos apartará?
+a31	Contendamos, jóvenes
+a34	¡Oh, cuán bueno y cuán hermoso!
+a35	¿Quién es esta?
+a38	¡Señor! ¡Señor!
+a39	Sigue tu carrera
+a42	Alegría y gran bendición
+a44	Mi conversión
+a46	En esta reunión, Señor Jesús
+a48	Gocémonos y alegrémonos
+a49	Venceré, venceré
+a50	Lámpara en mi senda es
+a52	Qué dulce es tu enseñanza
+a56	Fue el Cordero y tomó el libro
+a62	Salvación prometió el Señor
+a63	Con gratitud, ¡oh santo Dios!
+a64	Bendición recibió tu iglesia
+a67	En otro tiempo yo me encontré
+a68	No temas, que yo redimí
+a69	¿Has hallado la paz?
+a76	La tumba lo encerró
+a79	Ya se acerca el día
+a80	Dame un nuevo corazón
+a86	Partió mi Maestro
+a87	¿Con qué pagaremos?
+a92	Tú, la escogida de entre los pueblos
+a93	De los cielos un ángel vendrá
+a94	Pronto aparecerá
+a96	Cuán tiernamente
+a98	Yo iré con mi Rey
+a99	Allá en la mansión
+a103	Una esperanza reina ya
+a104	Porque Él vive
+a106	Allá quiero estar
+a111	Cuán grande es Él
+a113	Sión, ciudad celestial
+a114	Yo sé que el Padre sabe
+a115	Venid a mí, mi Señor Jesús
+a119	Antes que tú seas bautizado
+a120	Traigo mi vida a ti, Señor
+a121	Soy feliz
+a122	Peregrinando en el desierto
+a123	Hacia la Roca más alta
+a124	Brillaré por Jesús
+a127	En esta vida esperamos la victoria
+a132	Yo sé que Jesús me vino a salvar
+a133	Como el arca de Noé
+a134	Seré feliz si caridad hay en mi alma
+a138	Esfuérzate y sé valiente
+a143	El que venciere será vestido
+a150	Cuando el Señor sacó al pueblo de Israel
+a157	Cuando Moisés sacó a Israel
+a159	En la tierra cantaré: ¡salvo soy!
+a163	Qué grande gozo siente ya
+a165	¿Qué dirás al saber?
+a169	Oh mensajero del Maestro
+a171	Habladme más de Cristo
+a172	Sembraré la simiente preciosa
+a173	Jóvenes, vamos a luchar
+a178	Tenme brillando, Señor
+a179	¡Salid, valiente batallón de Israel!
+a187	Somos escuadrón cristiano
+a189	Valientes soldados en la lucha
+a190	Surjan regias vanguardias
+a192	Cristo me invita que vaya con Él
+a199	Jesús el Rey, el Santo de Israel
+a200	En una dura cruz
+a201	Jesús llegó a Samaria
+a209	Oh, mi corazón rebosa
+a213	Hoy Jesucristo está llamando
+a214	Qué grande gozo sentí
+a215	Encontrándome perdido
+a216	Ya Dios borró mi maldad
+a218	Cantad a Jehová canción nueva
+a221	En pecado me encontró Jesús
+a225	Viví en el mundo sin Dios
+a227	¡Perdón, mi Señor!
+a230	Dulces melodías cantaré
+a231	Tú conoces, Señor
+a232	Oí la voz del Espíritu de Dios
+a233	Con Cristo está mi vida
+a234	Señor, tú ves mi corazón
+a236	Bienaventurado será el varón
+a238	Aviva nuestro frágil ser
+a239	¡Oh Cristo amado!
+a240	Glorioso día, cuando escuché tu voz
+a243	Si habéis, pues, resucitado
+a244	Qué grandes las maravillas de mi Dios
+a252	María Magdalena se rinde a Jesús
+a253	¡Oh, qué felicidad ya siente mi alma!
+a263	Cristo me dice: "Límpiate más"
+a265	¡Oh, cuán hermoso es habitar aquí!
+a271	Bendición, comunión es el cántico divino
+a273	Démosle gracias al Señor
+a274	Ya el buen Jesús al cielo ascendió
+a275	El nombre de Dios es nombre sin igual
+a279	Cuán dulce es el nombre de Jesús
+a282	Quiero sentir bendición, oh dulce Dios
+a285	Yo sé que Cristo es mi Pastor
+a288	Al compás de mil voces
+a291	Resucitó, la nueva dad
+a294	Vino un mensajero como precursor de Él
+a297	Jesús, hallándome perdido
+a307	Cuán glorioso
+a319	Oíd, toda la tierra, quién es Jehová
+a321	Aleluya, que el Señor
+a329	El nuevo sol que brillará en Sión
+a348	¿Para qué pecar si soy salvo?
+a349	Allí brilló tu luz
+a352	Qué dulce es tu nombre
+a353	¿Venceremos? Sí, venceremos
+a362	El tiempo está cerca
+a364	¿Saber quieres por qué canto tan gozoso?
+a368	Orar y más orar
+a369	Resucitó el Maestro
+a370	Cuán bella es la historia
+a372	Llegáronse los tiempos
+a373	Cantaré, cantaré a Jesús
+a392	La amada del Maestro se prepara
+a394	Cristo ya resucitó
+a398	Jehová, tú eres mi buen Pastor
+a399	Cuando a solas vagué
+a408	El buen Pastor está llamando
+a409	Mi médico es el Señor Jesús
+a410	En tus altares, ¡oh Jehová de los ejércitos!
+a415	Cuán pendón hermoso
+a416	El Espíritu Santo
+a418	Si estás cansado
+a420	El León de Judá es digno
+a422	¿Fallará en la defensa de Sión la juventud?
+a430	¡Dios está aquí!
+a439	Yo te toqué, Señor
+a456	Oh, qué rico es el cristiano
+a469	En Belén se oyó la voz
+a476	Nada me aflige
+a480	Qué gloria es decir
+a485	Yo espero la victoria
+a493	Gloria a ti, Jesús divino
+a510	Oh, cantádmelas otra vez
+a517	¿Dónde está la obra de Satán?
+a520	Loor a ti, mi Dios, en esta noche
+a522	Al Calvario solo Jesús ascendió
+a530	Mi Jesús ascendió
+a531	Maestro de Galilea
+a534	Yo espero el día alegre
+a536	No te dé temor hablar de Cristo
+a547	Cantan los ángeles
+a559	Si al cruel enemigo
+a571	¿Quieres sobre el mundo ser un vencedor?
+a604	No habrá tristeza
+a607	Alguna vez ya no estaré
+a609	¡Estad por Cristo firmes!
+a611	Los niños son de Cristo
+a614	Hallé un buen amigo
+a615	Una mañana mi vida alumbró
+a617	Todo el Señor hizo por mí
+a619	Cuán gloriosa será la mañana
+a620	Por fe voy a alcanzar la vida eterna
+a626	Háblame, Señor
+a630	Dios, Dios mío, eres tú
+a632	Cristo está buscando
+a634	Por mí sufrió en una cruz

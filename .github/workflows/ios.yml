@@ -1,0 +1,49 @@
+# Compila la app para iPhone en una Mac de GitHub y deja un .ipa SIN FIRMAR para descargar.
+# Después se firma e instala desde Windows con Sideloadly o AltStore usando un Apple ID gratuito.
+#
+# Se ejecuta a mano: pestaña "Actions" → "iOS (ipa sin firmar)" → "Run workflow".
+name: iOS (ipa sin firmar)
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build-ios:
+    runs-on: macos-15
+    timeout-minutes: 60
+    defaults:
+      run:
+        working-directory: app
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.50.2
+          cache: true
+
+      - name: Dependencias
+        run: flutter pub get
+
+      - name: Pruebas
+        run: flutter test
+
+      - name: Compilar (sin firma)
+        run: flutter build ios --release --no-codesign
+
+      - name: Empaquetar .ipa
+        run: |
+          rm -rf Payload
+          mkdir Payload
+          cp -R build/ios/iphoneos/Runner.app Payload/
+          echo "Audios en el bundle: $(ls Payload/Runner.app/audio | wc -l)"
+          zip -qry HimnarioEBP-sin-firmar.ipa Payload
+          ls -lh HimnarioEBP-sin-firmar.ipa
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: HimnarioEBP-ios
+          path: app/HimnarioEBP-sin-firmar.ipa
+          compression-level: 0
+          retention-days: 14

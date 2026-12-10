@@ -1,0 +1,14 @@
+# mp3 originales (1.2 GB): la app usa las versiones .m4a de app/android/audio_pack
+/AlabanzasEBPAudios/
+
+# Configuración local del editor y de Claude
+.claude/settings.local.json
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Sistema
+.DS_Store
+Thumbs.db

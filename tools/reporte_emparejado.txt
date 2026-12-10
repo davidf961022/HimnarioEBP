@@ -1,0 +1,6 @@
+DESFASE  audio 57 'En la Biblia Encontramos la Enseñanza'  ->  PDF 56 'En la Biblia encontramos la enseñanza'  (0.98)
+DESFASE  audio 59 'Me Ama Jesus'  ->  PDF 56 'Me ama Jesús'  (0.94)
+DESFASE  audio 91 'Con Voz Benigna'  ->  PDF 90 'Con voz benigna'  (0.98)
+DESFASE  audio 94 'Pronto Aparecera'  ->  PDF 95 'Pronto aparecera'  (0.98)
+SIN LETRA  audio 476 'Nada Me Aflige'
+SIN LETRA  audio 485 'Yo Espero La Victoria'
